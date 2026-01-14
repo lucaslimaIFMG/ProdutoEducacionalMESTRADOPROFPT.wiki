@@ -2,7 +2,7 @@ O projeto Jornada Heroica consiste em uma API desenvolvida em ASP.NET Core que i
 o comportamento do bot sem recompilar a aplicação.
 
 
-3. Arquitetura Geral
+# 3. Arquitetura Geral
 A solução é composta pelos seguintes componentes principais:
 3.1 ASP.NET Core Web API
 Responsável por expor o endpoint de webhook eCentraliza a lógica de orquestração da aplicação.
